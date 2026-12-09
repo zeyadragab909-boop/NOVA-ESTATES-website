@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Properties — Nova Estates</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar-root"></div>
+
+<main>
+  <header class="page-header">
+    <div class="wrap">
+      <div class="eyebrow">THE COLLECTION</div>
+      <h1 class="h-page">Properties</h1>
+      <p class="body-lg">Every residence currently available across the Nova Estates portfolio.</p>
+    </div>
+  </header>
+
+  <section class="section-tight" style="padding-top:56px;">
+    <div class="wrap">
+      <form class="filter-bar" id="filterForm">
+        <div class="filter-field">
+          <label for="fLocation">Location</label>
+          <select id="fLocation"><option value="">All Locations</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="fType">Property Type</label>
+          <select id="fType">
+            <option value="">All Types</option>
+            <option value="Villa">Villa</option>
+            <option value="Apartment">Apartment</option>
+            <option value="Penthouse">Penthouse</option>
+            <option value="Mansion">Mansion</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="fPrice">Price</label>
+          <select id="fPrice">
+            <option value="">Any Price</option>
+            <option value="0-1000000">Under $1M</option>
+            <option value="1000000-3000000">$1M – $3M</option>
+            <option value="3000000-6000000">$3M – $6M</option>
+            <option value="6000000-999999999">$6M+</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="fBeds">Bedrooms</label>
+          <select id="fBeds">
+            <option value="">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="fArea">Min. Area</label>
+          <select id="fArea">
+            <option value="">Any Size</option>
+            <option value="100">100 m&sup2;+</option>
+            <option value="300">300 m&sup2;+</option>
+            <option value="500">500 m&sup2;+</option>
+            <option value="800">800 m&sup2;+</option>
+          </select>
+        </div>
+        <div class="filter-meta">
+          <select class="sort-select" id="sortSelect">
+            <option value="default">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="area-desc">Largest Area</option>
+          </select>
+          <button type="button" class="filter-clear" id="clearFilters">Clear filters</button>
+        </div>
+      </form>
+
+      <div class="filter-chips" id="filterChips"></div>
+
+      <p class="label-sm" id="resultCount" style="margin-bottom:32px; display:block;"></p>
+
+      <div class="property-grid stagger" id="propertyGrid"></div>
+      <div class="empty-state" id="emptyState" style="display:none;">
+        <h3 class="h-section">No properties match</h3>
+        <p class="body">Try adjusting or clearing your filters.</p>
+        <button class="btn" id="emptyClear">Clear filters</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="footer-root"></div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/properties.js"></script>
+</body>
+</html>

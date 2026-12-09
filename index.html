@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Estates — Exceptional Properties</title>
+<meta name="description" content="Nova Estates. Find your dream property across the world's most desirable locations.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbar-root"></div>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" style="padding:0;">
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/properties/modern-villa.jpg">
+      <source src="assets/hero/hero-animation.mp4" type="video/mp4">
+    </video>
+    <div class="hero-scrim"></div>
+    <div class="hero-content">
+      <div class="eyebrow hero-eyebrow">LUXURY LIVING, BEYOND EXPECTATIONS</div>
+      <h1 class="h-hero">Find your<br>dream property</h1>
+      <p class="hero-sub">Discover extraordinary homes in the world's most desirable locations. Luxury, privacy and timeless value — all in one place.</p>
+      <div class="hero-actions">
+        <a href="properties.html" class="btn">Explore Properties</a>
+      </div>
+    </div>
+    <div class="scroll-cue"><span class="line"></span><span>SCROLL</span></div>
+  </section>
+
+  <div class="wrap">
+    <form class="search-bar" id="heroSearch">
+      <div class="search-field">
+        <label for="sLocation">Location</label>
+        <select id="sLocation" name="location">
+          <option value="">Where do you want to live?</option>
+          <option value="dubai">Dubai</option>
+          <option value="new-cairo">New Cairo</option>
+          <option value="sheikh-zayed">Sheikh Zayed</option>
+          <option value="north-coast">North Coast</option>
+          <option value="riyadh">Riyadh</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label for="sType">Property Type</label>
+        <select id="sType" name="type">
+          <option value="">Any Type</option>
+          <option value="Villa">Villa</option>
+          <option value="Apartment">Apartment</option>
+          <option value="Penthouse">Penthouse</option>
+          <option value="Mansion">Mansion</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label for="sPrice">Price Range</label>
+        <select id="sPrice" name="price">
+          <option value="">Any Price</option>
+          <option value="0-1000000">Under $1M</option>
+          <option value="1000000-3000000">$1M – $3M</option>
+          <option value="3000000-6000000">$3M – $6M</option>
+          <option value="6000000-999999999">$6M+</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label for="sBeds">Bedrooms</label>
+        <select id="sBeds" name="beds">
+          <option value="">Any</option>
+          <option value="1">1+</option>
+          <option value="2">2+</option>
+          <option value="3">3+</option>
+          <option value="4">4+</option>
+          <option value="5">5+</option>
+        </select>
+      </div>
+      <div class="search-submit">
+        <button type="submit" class="btn">Search</button>
+      </div>
+    </form>
+  </div>
+  <div class="hero-spacer"></div>
+
+  <!-- FEATURED PROPERTIES -->
+  <section>
+    <div class="wrap">
+      <div class="section-header reveal">
+        <div>
+          <div class="eyebrow" style="margin-bottom:16px;">SELECTED RESIDENCES</div>
+          <h2 class="h-section">Featured properties</h2>
+        </div>
+        <p class="body">A curated selection of residences chosen for their architecture, location and rarity.</p>
+      </div>
+      <div class="property-grid stagger" id="featuredGrid"></div>
+      <div style="margin-top:64px; text-align:center;">
+        <a href="properties.html" class="btn-text reveal">View all properties<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATIONS -->
+  <section>
+    <div class="wrap">
+      <div class="section-header reveal">
+        <div>
+          <div class="eyebrow" style="margin-bottom:16px;">WHERE TO LIVE</div>
+          <h2 class="h-section">Explore locations</h2>
+        </div>
+        <p class="body">Five addresses, each defined by a distinct relationship between architecture and place.</p>
+      </div>
+    </div>
+    <div class="loc-row reveal" id="locRow"></div>
+  </section>
+
+  <!-- WHY NOVA ESTATES -->
+  <section>
+    <div class="wrap">
+      <div class="section-header reveal">
+        <div>
+          <div class="eyebrow" style="margin-bottom:16px;">THE NOVA STANDARD</div>
+          <h2 class="h-section">Why Nova Estates</h2>
+        </div>
+        <p class="body">A different way of finding a home — built on curation, precision and quiet confidence.</p>
+      </div>
+      <div class="value-grid stagger">
+        <div class="value-item reveal">
+          <div class="value-num">01</div>
+          <h3>Curated properties</h3>
+          <p class="body">Every residence is selected for its architectural integrity, not simply its listing price.</p>
+        </div>
+        <div class="value-item reveal">
+          <div class="value-num">02</div>
+          <h3>Exceptional locations</h3>
+          <p class="body">We work only in places that hold their value — geographically, culturally and architecturally.</p>
+        </div>
+        <div class="value-item reveal">
+          <div class="value-num">03</div>
+          <h3>Intelligent discovery</h3>
+          <p class="body">Search and filtering built around how people actually decide where to live.</p>
+        </div>
+        <div class="value-item reveal">
+          <div class="value-num">04</div>
+          <h3>Personalised matching</h3>
+          <p class="body">Our matching experience learns what matters to you before recommending a single home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND YOUR MATCH TEASER -->
+  <section style="padding-top:0;">
+    <div class="cta-band reveal">
+      <img src="assets/properties/penthouse.jpg" alt="">
+      <div class="cta-band-content">
+        <div class="eyebrow">INTELLIGENT MATCHING</div>
+        <h2 class="h-section">Find your match</h2>
+        <p class="body-lg">Answer a few questions about how you live, and we'll match you against every property in our collection.</p>
+        <a href="match.html" class="btn">Find Your Match</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERIOR SHOWCASE -->
+  <section>
+    <div class="wrap">
+      <div class="section-header reveal">
+        <div>
+          <div class="eyebrow" style="margin-bottom:16px;">INSIDE NOVA HOMES</div>
+          <h2 class="h-section">Luxury living</h2>
+        </div>
+        <p class="body">A closer look at the interiors that define the Nova collection.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="interior-strip reveal" id="interiorStrip"></div>
+    </div>
+  </section>
+</main>
+
+<div id="footer-root"></div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
